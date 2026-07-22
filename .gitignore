@@ -1,0 +1,5 @@
+# Internal notes, not for publication
+.internal/
+
+# JetBrains IDE config
+.idea/
