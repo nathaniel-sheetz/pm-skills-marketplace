@@ -10,7 +10,7 @@
       "name": "pm-skills",
       "source": "./plugins/pm-skills",
       "description": "Skills for drafting new epics, new issues/stories/bugs, and release notes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Nathaniel Sheetz",
         "email": "nathaniel.sheetz@logile.com"
