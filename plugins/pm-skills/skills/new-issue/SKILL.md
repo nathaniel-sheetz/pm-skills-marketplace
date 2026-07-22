@@ -15,3 +15,11 @@ Style: BE CONCISE. Use paragraphs, not sections, and introduce each paragraph wi
 If a new configuration parameter is needed, the correct format for it is CAPITAL_LETTERS_WITH_UNDERSCORES.
 
 If the user provides multiple bugs/enhancements at once, recommend splitting them to the user first, and then proceed to draft based on the user's input.
+
+## Inputs & tools
+
+If you are given only a Jira ticket key (e.g. `MOB-52`) with no description, fetch the issue first rather than asking for the content. Call `getJiraIssue` with `cloudId: "logile.atlassian.net"` and `issueIdOrKey` set to the key. If that tool is unavailable or blocked in the current environment, fall back to `Atlassian:search` for the key, then `Atlassian:fetch` on the returned ARI. Do not spend `tool_search` calls rediscovering this.
+
+## Output
+
+Present the Definition of Ready in chat. Offer to write it back to the Jira issue (as the description or a comment) only if the user confirms — do not modify Jira automatically.
